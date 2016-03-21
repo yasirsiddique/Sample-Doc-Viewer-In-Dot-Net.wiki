@@ -11,6 +11,6 @@ Download the zip file. After extracting the file run the solution file of the pr
  ![](https://github.com/yasirsiddique/Sample-Doc-Viewer-In-Dot-Net/blob/master/Directory.JPG)
 
 Once project is opened in Visual Studio 2012 or higher version the solution explorer will have a following look.
- 
+ ![](https://github.com/yasirsiddique/Sample-Doc-Viewer-In-Dot-Net/blob/master/SolutionExplorer.JPG)
  “LandingPage.aspx” is the default page that will load upon running of application. Source folder contains the files with different formats that could be displayed in the viewer. By default “mcqs.pdf” will be displayed.
 
