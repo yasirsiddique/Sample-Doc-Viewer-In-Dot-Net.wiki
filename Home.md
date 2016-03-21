@@ -8,7 +8,7 @@ Application consists of a document viewer which is built using GroupDocs DLL. Gr
 
 	How it Works:
 Download the zip file. After extracting the file run the solution file of the project. Screenshot of extracted folder is as under:
- 
+ ![](https://github.com/yasirsiddique/Sample-Doc-Viewer-In-Dot-Net/blob/master/Directory.JPG)
 
 Once project is opened in Visual Studio 2012 or higher version the solution explorer will have a following look.
  
